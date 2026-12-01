@@ -1255,6 +1255,14 @@ describe("links to pages removed by filters (crawl-links#7)", () => {
     assert.ok((anchors(home)[0].properties.className as string[]).includes("broken"))
   })
 
+  test("clears the initial broken mark when a folder page is generated", () => {
+    const home = page("index", [link("projects", ["internal", "internal-link", "broken"])])
+    const changed = new Set<FullSlug>()
+    markUnpublishedLinks([home], new Map(), new Set(["projects/index"]), changed)
+    assert.deepStrictEqual(anchors(home)[0].properties.className, ["internal", "internal-link"])
+    assert.deepStrictEqual([...changed], ["index"])
+  })
+
   test("marks links to folder and tag pages no page type generated", () => {
     const home = page("index", [
       link("drafts/index"),

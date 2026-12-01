@@ -38,7 +38,12 @@ export function findUnresolvedLinks(ctx: BuildCtx, content: ProcessedContent[]):
     )) {
       if (existing.has(to)) continue
       // the site root, and folder links whose folder page has an index
-      if (to === "/" || existing.has(`${to}index` as SimpleSlug)) continue
+      if (
+        to === "/" ||
+        existing.has(`${to}index` as SimpleSlug) ||
+        (!to.endsWith("/") && existing.has(`${to}/`))
+      )
+        continue
       const removedBy = filteredBy(to.endsWith("/") ? `${to}index` : to)
       unresolved.push({
         from,

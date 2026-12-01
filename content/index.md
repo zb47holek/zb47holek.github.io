@@ -1,1 +1,20 @@
-Long before time had a name, the First Spinjitzu Master created Ninjago using four elemental weapons. But when he passed, a dark presence sought out to collect them all: Lord Garmadon. So I, Sensei Wu, his brother, sought out to find four ninja to collect them first.
+---
+title: Homepage
+creationDate: 2026-12-01
+---
+index page
+
+article types:
+- #a
+- #b
+- #c
+
+click on [[Projects|this thing]] to see my projects folder
+
+***
+
+SiLu
+
+$$
+\ce{ Q = mc\Delta t }
+$$

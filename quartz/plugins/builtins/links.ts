@@ -256,8 +256,15 @@ export function markUnpublishedLinks(
         props.className = classes
         props[attr] = value
         marked++
-      } else if (cleared) {
+      } else if (
+        cleared ||
+        (generated &&
+          classes.includes("broken") &&
+          (live.has(target) || live.has(`${target}/index`)))
+      ) {
+        // A folder may be generated after the initial link crawl; it is a valid target now.
         props.className = classes.filter((c) => c !== "broken")
+        touched = true
       }
     })
     if (touched && changed && file.data.slug) changed.add(file.data.slug)
