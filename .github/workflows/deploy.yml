@@ -22,8 +22,8 @@ jobs:
           node-version: 24
           cache: npm
       - run: npm ci
-      - run: npx quartz plugin install
-      - run: npx quartz build
+      - run: node quartz/bootstrap-cli.mjs plugin install
+      - run: node quartz/bootstrap-cli.mjs build
       - uses: actions/upload-pages-artifact@v3
         with:
           path: public
@@ -36,3 +36,4 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
+
