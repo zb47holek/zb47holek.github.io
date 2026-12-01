@@ -15,7 +15,17 @@ body { font-family: var(--reading-font); font-size: 16px; line-height: 1.6; }
 h1, h2, h3, h4, h5, h6, .article-title { font-family: var(--reading-font); }
 code, pre { font-family: var(--reading-mono); }
 .page > #quartz-body .center { min-width: 0; }
-article { max-width: 50rem; line-height: 1.6; }
+// Give the reading column the space left by the navigation panels.
+.page { max-width: 1800px; }
+@media (min-width: 1201px) {
+  .page > #quartz-body { grid-template-columns: 240px minmax(0, 1fr) 240px; }
+  .page > #quartz-body .sidebar { padding-left: 1.5rem; padding-right: 1.5rem; }
+}
+@media (min-width: 801px) and (max-width: 1200px) {
+  .page > #quartz-body { grid-template-columns: 240px minmax(0, 1fr); }
+  .page > #quartz-body .sidebar.left { padding-left: 1rem; padding-right: 1rem; }
+}
+article { line-height: 1.6; }
 article .markdown-rendered > :first-child { margin-top: 0; }
 article :is(p, ul, ol) { margin-block: .4em; }
 article li > :is(p, ul, ol) { margin-block: .25em; }
@@ -61,6 +71,4 @@ article .math-display:has(mtable), article mjx-container[display="true"]:has(mjx
 :root[saved-theme="dark"] article img[src$=".light.svg"] { display: none; }
 
 // Optional per-note class: cssclasses: [homepage]
-article.homepage { max-width: 50rem; }
 article.homepage :is(h1, h2) { margin-top: 1.2em; }
-@media (max-width: 600px) { article { max-width: 100%; } }
