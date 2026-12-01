@@ -4,6 +4,7 @@
     "cssclasses": "multitext",
     "tags": "tags",
     "topic": "multitext",
-    "creationDate": "date"
+    "creationDate": "date",
+    "modified": "date"
   }
 }

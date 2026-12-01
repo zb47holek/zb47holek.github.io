@@ -23,3 +23,13 @@ content/.obsidian/*
 !content/.obsidian/page-preview.json
 !content/.obsidian/switcher.json
 !content/.obsidian/types.json
+
+# Share only the reviewed Minimal theme preferences, not other plugin data.
+!content/.obsidian/plugins/
+content/.obsidian/plugins/*
+!content/.obsidian/plugins/obsidian-minimal-settings/
+content/.obsidian/plugins/obsidian-minimal-settings/*
+!content/.obsidian/plugins/obsidian-minimal-settings/data.json
+!content/.obsidian/plugins/obsidian-style-settings/
+content/.obsidian/plugins/obsidian-style-settings/*
+!content/.obsidian/plugins/obsidian-style-settings/data.json

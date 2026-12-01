@@ -17,5 +17,5 @@
     "Sharp Nodes"
   ],
   "monospaceFontFamily": "Unifont,JuliaMono,Noto Emoji,SGA Smooth,Source Code Pro,Lucida Console",
-  "showRibbon": true
+  "showRibbon": false
 }
