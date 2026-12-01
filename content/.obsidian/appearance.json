@@ -1,0 +1,21 @@
+{
+  "cssTheme": "Minimal",
+  "accentColor": "",
+  "baseFontSizeAction": false,
+  "theme": "system",
+  "interfaceFontFamily": "Franklin Gothic,Noto Emoji,Unifont",
+  "textFontFamily": "Franklin Gothic Book,Franklin Gothic,Segoe UI,Helvetica,Arial,Noto Emoji,Unifont,Inter",
+  "baseFontSize": 16,
+  "enabledCssSnippets": [
+    "More Callouts",
+    "`Center` Callout",
+    "copypastaMermaidCropSnippet",
+    "Preferences",
+    "Vibecoded Mermaid Left Align",
+    "excalidraw-theme-switch",
+    "quotes-page",
+    "Sharp Nodes"
+  ],
+  "monospaceFontFamily": "Unifont,JuliaMono,Noto Emoji,SGA Smooth,Source Code Pro,Lucida Console",
+  "showRibbon": true
+}

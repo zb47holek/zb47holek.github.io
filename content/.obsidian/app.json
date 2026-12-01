@@ -1,0 +1,12 @@
+{
+  "promptDelete": false,
+  "attachmentFolderPath": "_assets/unsorted",
+  "alwaysUpdateLinks": true,
+  "showUnsupportedFiles": true,
+  "trashOption": "local",
+  "newFileLocation": "root",
+  "settingsPopoutWindow": false,
+  "deleteUnlinkedAttachments": "never",
+  "strictLineBreaks": true,
+  "showLineNumber": false
+}

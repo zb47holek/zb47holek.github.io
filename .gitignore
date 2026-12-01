@@ -3,7 +3,7 @@ node_modules
 public
 prof
 tsconfig.tsbuildinfo
-.obsidian
+/.obsidian/
 .quartz-cache
 private/
 .replit
@@ -11,3 +11,15 @@ replit.nix
 .quartz/
 quartz/cli/tui/dist/
 .turbo/
+
+# Only portable core Obsidian preferences are shared
+content/.obsidian/*
+!content/.obsidian/app.json
+!content/.obsidian/appearance.json
+!content/.obsidian/core-plugins.json
+!content/.obsidian/hotkeys.json
+!content/.obsidian/canvas.json
+!content/.obsidian/command-palette.json
+!content/.obsidian/page-preview.json
+!content/.obsidian/switcher.json
+!content/.obsidian/types.json
