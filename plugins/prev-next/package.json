@@ -1,0 +1,14 @@
+{
+  "name": "@site/prev-next",
+  "version": "1.0.0",
+  "type": "module",
+  "exports": { ".": "./index.js", "./components": "./index.js", "./package.json": "./package.json" },
+  "quartz": {
+    "name": "prev-next",
+    "displayName": "Previous and next links",
+    "category": "component",
+    "quartzVersion": ">=5.0.0",
+    "components": { "PrevNext": { "defaultPosition": "afterBody", "defaultPriority": 20 } }
+  },
+  "peerDependencies": { "preact": "^10.0.0", "@quartz-community/utils": "^1.3.0" }
+}

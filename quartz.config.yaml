@@ -47,6 +47,11 @@ configuration:
     enableSiteMap: true
     enableRSS: true
 plugins:
+  - source: '@site/prev-next'
+    enabled: true
+    layout:
+      position: afterBody
+      priority: 20
   - source: "@quartz-community/created-modified-date"
     enabled: true
     options:
@@ -269,4 +274,5 @@ layout:
         right: []
     canvas: {}
     bases: {}
+
 
