@@ -14,7 +14,7 @@
 body { font-family: var(--reading-font); font-size: 16px; line-height: 1.6; }
 h1, h2, h3, h4, h5, h6, .article-title { font-family: var(--reading-font); }
 code, pre { font-family: var(--reading-mono); }
-.page > #quartz-body .center { min-width: 0; }
+.page > #quartz-body .center { min-width: 0; width: 100%; }
 // Give the reading column the space left by the navigation panels.
 .page { max-width: 1800px; }
 @media (min-width: 1201px) {
