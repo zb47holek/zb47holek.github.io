@@ -1,3 +1,66 @@
 @use "./variables.scss" as *;
 
-// put your custom CSS here!
+// Minimal-inspired reading view, adapted from the vault's Notion and Flexoki schemes.
+:root {
+  --reading-muted-surface: #f7f6f4;
+  --reading-rule: #dbdbda;
+  --reading-font: "Franklin Gothic Book", "Franklin Gothic", "Segoe UI", Helvetica, Arial, sans-serif;
+  --reading-mono: "JuliaMono", "Source Code Pro", "Lucida Console", monospace;
+}
+:root[saved-theme="dark"] {
+  --reading-muted-surface: #1c1b1a;
+  --reading-rule: #343331;
+}
+body { font-family: var(--reading-font); font-size: 16px; line-height: 1.6; }
+h1, h2, h3, h4, h5, h6, .article-title { font-family: var(--reading-font); }
+code, pre { font-family: var(--reading-mono); }
+.page > #quartz-body .center { min-width: 0; }
+article { max-width: 50rem; line-height: 1.6; }
+article .markdown-rendered > :first-child { margin-top: 0; }
+article :is(p, ul, ol) { margin-block: .4em; }
+article li > :is(p, ul, ol) { margin-block: .25em; }
+article :is(h1, h2, h3, h4, h5, h6) {
+  line-height: 1.25;
+  margin: 1em 0 .4em;
+  font-weight: 600;
+}
+article h1 { font-size: 1.75em; }
+article h2 { font-size: 1.5em; }
+article h3 { font-size: 1.35em; }
+article h4 { font-size: 1.25em; }
+article h5 { font-size: 1.1em; font-weight: 700; }
+article h6 { font-size: 1em; }
+article :is(h1, h2, h3, h4) { border-bottom: 1px solid var(--reading-rule); padding-bottom: .2em; }
+.article-title { font-size: 1.75rem; font-weight: 600; line-height: 1.25; }
+article a.internal { background: transparent; padding: 0; font-weight: inherit; }
+article a.external { font-weight: inherit; text-decoration: underline; text-underline-offset: .15em; }
+article a:hover { text-decoration: underline; }
+article blockquote:not(.callout) {
+  margin: .4em 0; padding: .3em .6em; border-radius: 4px;
+  background: var(--reading-muted-surface);
+}
+article blockquote:not(.callout) > p { margin-block: .15em; white-space: pre-wrap; tab-size: 4; }
+article .callout { margin-block: .6em; padding: .75em 1em; border-radius: 4px; }
+article .callout-content > :first-child { margin-block-start: .5em; }
+article .callout-content > :last-child { margin-block-end: .25em; }
+article .callout[data-callout="center"], article .callout[data-callout="centre"], article .callout[data-callout="row"] {
+  text-align: center; background: transparent; border: 0; box-shadow: none; padding: 0;
+  .callout-title { display: none; }
+}
+article img { max-width: 100%; height: auto; border-radius: 4px; }
+article .mermaid svg { max-width: 100%; height: auto; }
+article .mermaid svg .timeline-node text { text-anchor: start; transform-box: fill-box; transform: translateX(-50%); }
+article :is(table, pre) { max-width: 100%; }
+article table { border-collapse: collapse; font-size: .95em; }
+article :is(th, td) { padding: .35em .6em; vertical-align: top; }
+article sup { font-size: .65em; line-height: 0; position: relative; vertical-align: baseline; top: -.5em; }
+article .math { overflow-x: auto; }
+article .math-display:has(mtable), article mjx-container[display="true"]:has(mjx-mtable) { text-align: left; }
+:root[saved-theme="light"] article img[src$=".dark.svg"],
+:root:not([saved-theme="dark"]) article img[src$=".dark.svg"],
+:root[saved-theme="dark"] article img[src$=".light.svg"] { display: none; }
+
+// Optional per-note class: cssclasses: [homepage]
+article.homepage { max-width: 50rem; }
+article.homepage :is(h1, h2) { margin-top: 1.2em; }
+@media (max-width: 600px) { article { max-width: 100%; } }
