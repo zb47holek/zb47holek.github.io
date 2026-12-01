@@ -1,0 +1,1 @@
+{"name":"@site/image-box","version":"1.0.0","type":"module","exports":{".":"./index.js","./package.json":"./package.json"},"quartz":{"name":"image-box","displayName":"Floating image boxes","category":["transformer","emitter"],"quartzVersion":">=5.0.0","defaultOrder":95},"peerDependencies":{"sharp":"^0.35.0","unist-util-visit":"^5.0.0","@quartz-community/utils":"^1.3.0"}}

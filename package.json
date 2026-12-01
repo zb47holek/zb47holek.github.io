@@ -120,7 +120,8 @@
     "ws": "^8.23.0",
     "yaml": "^2.8.2",
     "yargs": "^18.0.0",
-    "@site/prev-next": "file:plugins/prev-next"
+    "@site/prev-next": "file:plugins/prev-next",
+    "@site/image-box": "file:plugins/image-box"
   },
   "devDependencies": {
     "@changesets/cli": "^3.0.3",
